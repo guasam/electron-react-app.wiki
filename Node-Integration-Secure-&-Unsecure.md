@@ -1,7 +1,7 @@
 Using Node-specific modules in the **renderer process** isn’t enabled by default for security reasons. Defining their use case in preload scripts is recommended for proper context isolation.
 
 
-## ✅ Preload Api - Secure
+## ✅ Preload Api - Safe
 
 Define an API endpoint for your Node module use case that gets exposed to the **main world** via the **preload script**.  
 
@@ -33,7 +33,7 @@ window.api.readPacakgeJson()
 
 <br />
 
-## ⚠️ Node Integration - Unsecure
+## ⚠️ Node Integration - Unsafe
 
 Set `nodeIntegration: true` and `contextIsolation: false` inside the `webPreferences` option when creating the `BrowserWindow` in **lib/main/app.ts**.
 
