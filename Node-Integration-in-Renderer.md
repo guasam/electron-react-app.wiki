@@ -35,6 +35,10 @@ window.api.readPacakgeJson()
 
 ## ⚠️ Node Integration - Unsafe
 
+> **Note: This is not recommended for security purposes - [read more about it](https://www.electronjs.org/docs/latest/tutorial/security)**
+
+<br />
+
 Set `nodeIntegration: true` and `contextIsolation: false` inside the `webPreferences` option when creating the `BrowserWindow` in **lib/main/app.ts**.
 
 Then, it should be able use Node modules in the **renderer process (app)**. Just make sure to use `require` instead of `import` to load those modules.  
