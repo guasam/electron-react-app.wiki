@@ -1,5 +1,3 @@
-# How to use
-
 ## Installation
 
 Clone the repository and install dependencies:
