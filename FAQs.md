@@ -58,3 +58,21 @@ npm run build:unpack
 ```
 
 Distribution files will be located in the `dist` directory.
+
+
+# IPC Communication
+
+The app uses a secure IPC (Inter-Process Communication) system to communicate between the renderer and main processes:
+
+```ts
+// Renderer process (send message to main)
+window.api.send('channel-name', ...args)
+
+// Renderer process (receive message from main)
+window.api.receive('channel-name', (data) => {
+  console.log(data)
+})
+
+// Renderer process (invoke a method in main and get a response)
+const result = await window.api.invoke('channel-name', ...args)
+```
