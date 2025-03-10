@@ -5,7 +5,7 @@ A modern Electron application template with React, Vite, TypeScript, and Tailwin
 <br />
 
 <p align="center">
-    <img src="https://github.com/guasam/electron-react-app/raw/main/resources/build/icon.svg" width="64" />
+    <img src="https://github.com/guasam/electron-react-app/raw/main/app/assets/era-preview.png" />
 </p>
 
 
